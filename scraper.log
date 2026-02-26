@@ -1,0 +1,154 @@
+2026-02-26 17:16:45,181 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:16:45,181 - scraper - INFO - Fetching robots.txt for domain: https://theresanaiforthat.com
+2026-02-26 17:16:45,324 - scraper - INFO - Polite delay for 4.72 seconds before requesting https://theresanaiforthat.com/
+2026-02-26 17:16:50,040 - scraper - INFO - Fetching URL: https://theresanaiforthat.com/ (Attempt 1/3)
+2026-02-26 17:16:50,685 - scraper - ERROR - Blocking keyword 'blocked' detected.
+2026-02-26 17:16:50,685 - scraper - CRITICAL - CAPTCHA blocking detected on https://theresanaiforthat.com/. Stopping requests for domain https://theresanaiforthat.com.
+2026-02-26 17:16:50,687 - scraper - INFO - Fetching robots.txt for domain: https://httpstat.us
+2026-02-26 17:16:51,819 - scraper - WARNING - Failed to fetch robots.txt for https://httpstat.us: Remote end closed connection without response. Defaulting to allowed.
+2026-02-26 17:16:51,819 - scraper - INFO - Access to https://httpstat.us/503 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:16:51,819 - scraper - WARNING - URL https://httpstat.us/503 disallowed by robots.txt
+2026-02-26 17:16:51,819 - scraper - INFO - Access to https://httpstat.us/404 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:16:51,819 - scraper - WARNING - URL https://httpstat.us/404 disallowed by robots.txt
+2026-02-26 17:16:51,819 - scraper - INFO - Fetching robots.txt for domain: https://example.com
+2026-02-26 17:16:51,938 - scraper - INFO - Polite delay for 2.17 seconds before requesting https://example.com/
+2026-02-26 17:16:54,109 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 1/3)
+2026-02-26 17:16:54,382 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:16:54,382 - scraper - INFO - Exponential backoff applying delay of 1.14 seconds.
+2026-02-26 17:16:55,524 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 2/3)
+2026-02-26 17:16:55,799 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:16:55,799 - scraper - INFO - Exponential backoff applying delay of 2.53 seconds.
+2026-02-26 17:16:58,335 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 3/3)
+2026-02-26 17:16:58,702 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:16:58,702 - scraper - INFO - Exponential backoff applying delay of 4.73 seconds.
+2026-02-26 17:17:03,437 - scraper - ERROR - Failed to fetch https://example.com/ after 3 retries.
+2026-02-26 17:17:03,438 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:17:03,438 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:17:03,438 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:26:59,271 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:26:59,272 - scraper - INFO - Fetching robots.txt for domain: https://theresanaiforthat.com
+2026-02-26 17:26:59,529 - scraper - INFO - Polite delay for 4.55 seconds before requesting https://theresanaiforthat.com/
+2026-02-26 17:27:04,083 - scraper - INFO - Fetching URL: https://theresanaiforthat.com/ (Attempt 1/3)
+2026-02-26 17:27:05,371 - scraper - ERROR - Blocking keyword 'blocked' detected.
+2026-02-26 17:27:05,372 - scraper - CRITICAL - CAPTCHA blocking detected on https://theresanaiforthat.com/. Stopping requests for domain https://theresanaiforthat.com.
+2026-02-26 17:27:05,375 - scraper - INFO - Fetching robots.txt for domain: https://www.swiggy.com
+2026-02-26 17:27:05,679 - scraper - INFO - Access to https://www.swiggy.com/restaurants is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:27:05,680 - scraper - WARNING - URL https://www.swiggy.com/restaurants disallowed by robots.txt
+2026-02-26 17:27:05,680 - scraper - INFO - Fetching robots.txt for domain: https://httpstat.us
+2026-02-26 17:27:06,668 - scraper - WARNING - Failed to fetch robots.txt for https://httpstat.us: Remote end closed connection without response. Defaulting to allowed.
+2026-02-26 17:27:06,668 - scraper - INFO - Access to https://httpstat.us/503 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:27:06,669 - scraper - WARNING - URL https://httpstat.us/503 disallowed by robots.txt
+2026-02-26 17:27:06,669 - scraper - INFO - Access to https://httpstat.us/404 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:27:06,669 - scraper - WARNING - URL https://httpstat.us/404 disallowed by robots.txt
+2026-02-26 17:27:06,669 - scraper - INFO - Fetching robots.txt for domain: https://example.com
+2026-02-26 17:27:06,739 - scraper - INFO - Polite delay for 5.00 seconds before requesting https://example.com/
+2026-02-26 17:27:11,740 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 1/3)
+2026-02-26 17:27:12,497 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:27:12,498 - scraper - INFO - Exponential backoff applying delay of 1.69 seconds.
+2026-02-26 17:27:14,193 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 2/3)
+2026-02-26 17:27:14,578 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:27:14,578 - scraper - INFO - Exponential backoff applying delay of 2.94 seconds.
+2026-02-26 17:27:17,519 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 3/3)
+2026-02-26 17:27:17,900 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:27:17,900 - scraper - INFO - Exponential backoff applying delay of 4.48 seconds.
+2026-02-26 17:27:22,384 - scraper - ERROR - Failed to fetch https://example.com/ after 3 retries.
+2026-02-26 17:27:22,385 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:27:22,386 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:27:22,387 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:28:01,638 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:28:01,638 - scraper - INFO - Fetching robots.txt for domain: https://www.swiggy.com
+2026-02-26 17:28:01,799 - scraper - INFO - Access to https://www.swiggy.com/restaurants is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:28:01,799 - scraper - WARNING - URL https://www.swiggy.com/restaurants disallowed by robots.txt
+2026-02-26 17:28:01,800 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:28:01,802 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:28:01,802 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:28:56,801 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:28:56,802 - scraper - INFO - Fetching robots.txt for domain: https://fakestoreapi.com
+2026-02-26 17:28:56,953 - scraper - INFO - Access to https://fakestoreapi.com/products is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:28:56,954 - scraper - WARNING - URL https://fakestoreapi.com/products disallowed by robots.txt
+2026-02-26 17:28:56,955 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:28:56,956 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:28:56,957 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:33:29,584 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:33:29,585 - scraper - INFO - Fetching robots.txt for domain: https://www.swiggy.com
+2026-02-26 17:33:29,755 - scraper - INFO - Access to https://www.swiggy.com/restaurants is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:33:29,755 - scraper - WARNING - URL https://www.swiggy.com/restaurants disallowed by robots.txt
+2026-02-26 17:33:29,756 - scraper - INFO - Fetching robots.txt for domain: https://httpstat.us
+2026-02-26 17:33:30,708 - scraper - WARNING - Failed to fetch robots.txt for https://httpstat.us: Remote end closed connection without response. Defaulting to allowed.
+2026-02-26 17:33:30,709 - scraper - INFO - Access to https://httpstat.us/503 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:33:30,709 - scraper - WARNING - URL https://httpstat.us/503 disallowed by robots.txt
+2026-02-26 17:33:30,709 - scraper - INFO - Access to https://httpstat.us/404 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:33:30,710 - scraper - WARNING - URL https://httpstat.us/404 disallowed by robots.txt
+2026-02-26 17:33:30,710 - scraper - INFO - Fetching robots.txt for domain: https://example.com
+2026-02-26 17:33:30,782 - scraper - INFO - Polite delay for 3.26 seconds before requesting https://example.com/
+2026-02-26 17:33:34,045 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 1/3)
+2026-02-26 17:33:34,504 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:33:34,504 - scraper - INFO - Exponential backoff applying delay of 1.17 seconds.
+2026-02-26 17:33:35,671 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 2/3)
+2026-02-26 17:33:36,108 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:33:36,109 - scraper - INFO - Exponential backoff applying delay of 2.19 seconds.
+2026-02-26 17:33:38,298 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 3/3)
+2026-02-26 17:33:38,799 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:33:38,800 - scraper - INFO - Exponential backoff applying delay of 4.49 seconds.
+2026-02-26 17:33:43,292 - scraper - ERROR - Failed to fetch https://example.com/ after 3 retries.
+2026-02-26 17:33:43,293 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:33:43,295 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:33:43,295 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:34:49,621 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:34:49,622 - scraper - INFO - Fetching robots.txt for domain: https://www.swiggy.com
+2026-02-26 17:34:49,995 - scraper - INFO - Access to https://www.swiggy.com/restaurants is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:34:49,996 - scraper - WARNING - URL https://www.swiggy.com/restaurants disallowed by robots.txt
+2026-02-26 17:34:49,996 - scraper - INFO - Fetching robots.txt for domain: https://www.amazon.in
+2026-02-26 17:34:50,234 - scraper - INFO - Polite delay for 2.75 seconds before requesting https://www.amazon.in/
+2026-02-26 17:34:52,981 - scraper - INFO - Fetching URL: https://www.amazon.in/ (Attempt 1/3)
+2026-02-26 17:34:54,395 - scraper - INFO - Successfully extracted data from https://www.amazon.in/
+2026-02-26 17:34:54,398 - scraper - INFO - Fetching robots.txt for domain: https://www.flipkart.com
+2026-02-26 17:34:54,464 - scraper - INFO - Access to https://www.flipkart.com/ is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:34:54,464 - scraper - WARNING - URL https://www.flipkart.com/ disallowed by robots.txt
+2026-02-26 17:34:54,465 - scraper - INFO - Fetching robots.txt for domain: https://httpstat.us
+2026-02-26 17:34:55,499 - scraper - WARNING - Failed to fetch robots.txt for https://httpstat.us: Remote end closed connection without response. Defaulting to allowed.
+2026-02-26 17:34:55,500 - scraper - INFO - Access to https://httpstat.us/503 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:34:55,500 - scraper - WARNING - URL https://httpstat.us/503 disallowed by robots.txt
+2026-02-26 17:34:55,500 - scraper - INFO - Access to https://httpstat.us/404 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:34:55,500 - scraper - WARNING - URL https://httpstat.us/404 disallowed by robots.txt
+2026-02-26 17:34:55,501 - scraper - INFO - Fetching robots.txt for domain: https://example.com
+2026-02-26 17:34:55,573 - scraper - INFO - Polite delay for 2.40 seconds before requesting https://example.com/
+2026-02-26 17:34:57,978 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 1/3)
+2026-02-26 17:34:58,492 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:34:58,493 - scraper - INFO - Exponential backoff applying delay of 1.92 seconds.
+2026-02-26 17:35:00,416 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 2/3)
+2026-02-26 17:35:00,977 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:35:00,990 - scraper - INFO - Exponential backoff applying delay of 2.97 seconds.
+2026-02-26 17:35:03,970 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 3/3)
+2026-02-26 17:35:04,400 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:35:04,400 - scraper - INFO - Exponential backoff applying delay of 4.59 seconds.
+2026-02-26 17:35:08,991 - scraper - ERROR - Failed to fetch https://example.com/ after 3 retries.
+2026-02-26 17:35:08,994 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:35:08,996 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:35:08,996 - scraper - INFO - Scraper pipeline finished.
+2026-02-26 17:35:44,308 - scraper - INFO - Starting scraper pipeline...
+2026-02-26 17:35:44,309 - scraper - INFO - Fetching robots.txt for domain: https://www.amazon.in
+2026-02-26 17:35:44,587 - scraper - INFO - Polite delay for 2.01 seconds before requesting https://www.amazon.in/
+2026-02-26 17:35:46,592 - scraper - INFO - Fetching URL: https://www.amazon.in/ (Attempt 1/3)
+2026-02-26 17:35:47,948 - scraper - INFO - Successfully extracted data from https://www.amazon.in/
+2026-02-26 17:35:47,950 - scraper - INFO - Fetching robots.txt for domain: https://httpstat.us
+2026-02-26 17:35:48,890 - scraper - WARNING - Failed to fetch robots.txt for https://httpstat.us: Remote end closed connection without response. Defaulting to allowed.
+2026-02-26 17:35:48,890 - scraper - INFO - Access to https://httpstat.us/503 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:35:48,891 - scraper - WARNING - URL https://httpstat.us/503 disallowed by robots.txt
+2026-02-26 17:35:48,891 - scraper - INFO - Access to https://httpstat.us/404 is disallowed by robots.txt for User-Agent: ScraperInternBot/1.0
+2026-02-26 17:35:48,891 - scraper - WARNING - URL https://httpstat.us/404 disallowed by robots.txt
+2026-02-26 17:35:48,892 - scraper - INFO - Fetching robots.txt for domain: https://example.com
+2026-02-26 17:35:48,954 - scraper - INFO - Polite delay for 2.30 seconds before requesting https://example.com/
+2026-02-26 17:35:51,256 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 1/3)
+2026-02-26 17:35:51,686 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:35:51,686 - scraper - INFO - Exponential backoff applying delay of 1.45 seconds.
+2026-02-26 17:35:53,136 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 2/3)
+2026-02-26 17:35:53,736 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:35:53,736 - scraper - INFO - Exponential backoff applying delay of 2.58 seconds.
+2026-02-26 17:35:56,316 - scraper - INFO - Fetching URL: https://example.com/ (Attempt 3/3)
+2026-02-26 17:35:56,869 - scraper - ERROR - Request exception for https://example.com/: HTTPSConnectionPool(host='example.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)')))
+2026-02-26 17:35:56,870 - scraper - INFO - Exponential backoff applying delay of 4.41 seconds.
+2026-02-26 17:36:01,281 - scraper - ERROR - Failed to fetch https://example.com/ after 3 retries.
+2026-02-26 17:36:01,283 - scraper - INFO - Successfully exported data to output/results.json
+2026-02-26 17:36:01,285 - scraper - INFO - Successfully exported data to output/results.csv
+2026-02-26 17:36:01,285 - scraper - INFO - Scraper pipeline finished.

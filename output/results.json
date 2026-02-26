@@ -1,0 +1,546 @@
+[
+    {
+        "url": "https://www.amazon.in/",
+        "title": "Online Shopping site in India: Shop Online for Mobiles, Books, Watches, Shoes and More - Amazon.in",
+        "h1": null,
+        "meta_description": "Amazon.in: Online Shopping India - Buy mobiles, laptops, cameras, books, watches, apparel, shoes and e-Gift Cards. Free Shipping & Cash on Delivery Available.",
+        "rating": null,
+        "review_count": null,
+        "pricing": null,
+        "ctas": [
+            {
+                "text": "Main content",
+                "link": "#skippedLink"
+            },
+            {
+                "text": "Searchalt+/",
+                "link": "javascript:void(0)"
+            },
+            {
+                "text": "Cartshift+alt+C",
+                "link": "javascript:void(0)"
+            },
+            {
+                "text": "Homeshift+alt+H",
+                "link": "javascript:void(0)"
+            },
+            {
+                "text": "Ordersshift+alt+O",
+                "link": "javascript:void(0)"
+            },
+            {
+                "text": "Show/Hide shortcutsshift+alt+Z",
+                "link": null
+            },
+            {
+                "text": ".in",
+                "link": "/ref=nav_logo"
+            },
+            {
+                "text": "Delivering to Mumbai 400001Update location",
+                "link": ""
+            },
+            {
+                "text": "EN",
+                "link": "/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=topnav_lang"
+            },
+            {
+                "text": "Hello, sign inAccount & Lists",
+                "link": "https://www.amazon.in/ap/signin?openid.pape.max_auth_age=0&openid.return_to=https%3A%2F%2Fwww.amazon.in%2F%3F_encoding%3DUTF8%26ref_%3Dnav_ya_signin&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.assoc_handle=inflex&openid.mode=checkid_setup&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+            },
+            {
+                "text": "Returns& Orders",
+                "link": "/gp/css/order-history?ref_=nav_orders_first"
+            },
+            {
+                "text": "Cart",
+                "link": "/gp/cart/view.html?ref_=nav_cart"
+            },
+            {
+                "text": "All",
+                "link": "/gp/site-directory?ref_=nav_em_js_disabled"
+            },
+            {
+                "text": "Fresh",
+                "link": "/fresh?ref_=nav_cs_grocery"
+            },
+            {
+                "text": "MX Player",
+                "link": "/minitv?ref_=nav_avod_desktop_topnav"
+            },
+            {
+                "text": "Sell",
+                "link": "/b/32702023031?node=32702023031&ld=AZINSOANavDesktop_T3&ref_=nav_cs_sell_T3"
+            },
+            {
+                "text": "Bestsellers",
+                "link": "/gp/bestsellers/?ref_=nav_cs_bestsellers"
+            },
+            {
+                "text": "Mobiles",
+                "link": "/mobile-phones/b/?ie=UTF8&node=1389401031&ref_=nav_cs_mobiles"
+            },
+            {
+                "text": "Today's Deals",
+                "link": "/deals?ref_=nav_cs_gb"
+            },
+            {
+                "text": "Customer Service",
+                "link": "/gp/help/customer/display.html?nodeId=200507590&ref_=nav_cs_help"
+            },
+            {
+                "text": "Prime",
+                "link": "/prime?ref_=nav_cs_primelink_nonmember"
+            },
+            {
+                "text": "Fashion",
+                "link": "/gp/browse.html?node=6648217031&ref_=nav_cs_fashion"
+            },
+            {
+                "text": "New Releases",
+                "link": "/gp/new-releases/?ref_=nav_cs_newreleases"
+            },
+            {
+                "text": "Amazon Pay",
+                "link": "/gp/sva/dashboard?ref_=nav_cs_apay"
+            },
+            {
+                "text": "Electronics",
+                "link": "/electronics/b/?ie=UTF8&node=976419031&ref_=nav_cs_electronics"
+            },
+            {
+                "text": "Home & Kitchen",
+                "link": "/Home-Kitchen/b/?ie=UTF8&node=976442031&ref_=nav_cs_home"
+            },
+            {
+                "text": "Computers",
+                "link": "/computers-and-accessories/b/?ie=UTF8&node=976392031&ref_=nav_cs_pc"
+            },
+            {
+                "text": "Books",
+                "link": "/Books/b/?ie=UTF8&node=976389031&ref_=nav_cs_books"
+            },
+            {
+                "text": "Gift Cards",
+                "link": "/gift-card-store/b/?ie=UTF8&node=3704982031&ref_=nav_cs_gc"
+            },
+            {
+                "text": "Beauty & Personal Care",
+                "link": "/beauty/b/?ie=UTF8&node=1355016031&ref_=nav_cs_beauty"
+            },
+            {
+                "text": "Toys & Games",
+                "link": "/Toys-Games/b/?ie=UTF8&node=1350380031&ref_=nav_cs_toys"
+            },
+            {
+                "text": "Car & Motorbike",
+                "link": "/Car-Motorbike-Store/b/?ie=UTF8&node=4772060031&ref_=nav_cs_automotive"
+            },
+            {
+                "text": "Home Improvement",
+                "link": "/Home-Improvement/b/?ie=UTF8&node=4286640031&ref_=nav_cs_hi"
+            },
+            {
+                "text": "Grocery & Gourmet Foods",
+                "link": "/Gourmet-Specialty-Foods/b/?ie=UTF8&node=2454178031&ref_=nav_cs_grocery"
+            },
+            {
+                "text": "Sports, Fitness & Outdoors",
+                "link": "/Sports/b/?ie=UTF8&node=1984443031&ref_=nav_cs_sports"
+            },
+            {
+                "text": "Health, Household & Personal Care",
+                "link": "/health-and-personal-care/b/?ie=UTF8&node=1350384031&ref_=nav_cs_hpc"
+            },
+            {
+                "text": "Video Games",
+                "link": "/video-games/b/?ie=UTF8&node=976460031&ref_=nav_cs_video_games"
+            },
+            {
+                "text": "Custom Products",
+                "link": "/Amazon-Custom/b/?ie=UTF8&node=32615889031&ref_=nav_cs_custom"
+            },
+            {
+                "text": "Baby",
+                "link": "/Baby/b/?ie=UTF8&node=1571274031&ref_=nav_cs_baby"
+            },
+            {
+                "text": "Pet Supplies",
+                "link": "/Pet-Supplies/b/?ie=UTF8&node=2454181031&ref_=nav_cs_pets"
+            },
+            {
+                "text": "AmazonBasics",
+                "link": "/b/?node=6637738031&ref_=nav_cs_amazonbasics"
+            },
+            {
+                "text": "Audible",
+                "link": "/Audible-Books-and-Originals/b/?ie=UTF8&node=17941593031&ref_=nav_cs_audible"
+            },
+            {
+                "text": "Subscribe & Save",
+                "link": "/auto-deliveries/landing?ref_=nav_cs_sns"
+            },
+            {
+                "text": "Kindle eBooks",
+                "link": "/Kindle-eBooks/b/?ie=UTF8&node=1634753031&ref_=nav_cs_kindle_books"
+            },
+            {
+                "text": "Flights",
+                "link": "/flights?ref_=nav_cs_apay_desktop_topnav_flights"
+            },
+            {
+                "text": "Previous slide",
+                "link": "#"
+            },
+            {
+                "text": "Next slide",
+                "link": "#"
+            },
+            {
+                "text": "Cushion covers, bedsheets & more",
+                "link": "/b?_encoding=UTF8&node=1380442031&pd_rd_w=yzW5c&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Figurines, vases & more",
+                "link": "/b?_encoding=UTF8&node=1380374031&pd_rd_w=yzW5c&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Home storage",
+                "link": "/b?_encoding=UTF8&node=1380510031&pd_rd_w=yzW5c&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Lighting solutions",
+                "link": "/b?_encoding=UTF8&node=1380485031&pd_rd_w=yzW5c&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Explore all",
+                "link": "/b?_encoding=UTF8&node=12414705031&pd_rd_w=yzW5c&content-id=amzn1.sym.f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_p=f8e82c51-0408-4554-a158-9be4d776850d&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Up to 45% off | Laptops",
+                "link": "/b/ref=vpr_b2c_pqc_reg?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=PWdni&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Up to 60% off | Kitchen appliances",
+                "link": "/b/ref=vpr_b2c_pqc_reg?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=PWdni&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Min. 50% off | Office furniture",
+                "link": "/b/ref=vpr_b2c_pqc_reg?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=PWdni&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Register using GST, Udyam, FSSAI or BPAN",
+                "link": "/b/ref=vpr_b2c_pqc_reg?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=PWdni&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Create a free account",
+                "link": "/b/ref=vpr_b2c_pqc_reg?_encoding=UTF8&ie=UTF8&node=80662860031&pd_rd_w=PWdni&content-id=amzn1.sym.67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_p=67229eff-0afe-4e0d-95e7-8343f01b182e&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Air conditioners",
+                "link": "/s?_encoding=UTF8&bbn=81107432031&rh=n%3A81107432031%2Cp_85%3A10440599031&pd_rd_w=3J8ZI&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Refrigerators",
+                "link": "/s?_encoding=UTF8&bbn=81107433031&rh=n%3A81107433031%2Cp_85%3A10440599031&pd_rd_w=3J8ZI&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Microwaves",
+                "link": "/s?_encoding=UTF8&bbn=84514739031&rh=n%3A84514739031%2Cp_85%3A10440599031&pd_rd_w=3J8ZI&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Washing machines",
+                "link": "/s?_encoding=UTF8&bbn=84514752031&rh=n%3A84514752031%2Cp_85%3A10440599031&pd_rd_w=3J8ZI&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "See more",
+                "link": "/s?_encoding=UTF8&bbn=84514735031&rh=n%3A84514735031%2Cp_85%3A10440599031&pd_rd_w=3J8ZI&content-id=amzn1.sym.58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_p=58c90a12-100b-4a2f-8e15-7c06f1abe2be&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Cleaning supplies",
+                "link": "/s?_encoding=UTF8&i=home-improvement&bbn=61028133031&rh=n%3A61028133031%2Cp_72%3A1318476031%2Cp_36%3A-19900&_encoding=UTF8&qid=1714749719&rnid=3444809031&ref=sr_nr_p_36_3&pd_rd_w=qGmeM&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Bathroom accessories",
+                "link": "/s?_encoding=UTF8&i=home-improvement&rh=n%3A60834830031%2Cp_36%3A-39900%2Cp_72%3A1318476031&dc=&fs=true&qid=1714744556&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3AObcyf9vB3S72PU7NAfGZ%2FbllKjFxF%2BIh8NlJQg5c1A8%22&pd_rd_w=qGmeM&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Home tools",
+                "link": "/s?_encoding=UTF8&i=home-improvement&rh=n%3A95174669031%2Cp_36%3A3444810031%2Cp_72%3A1318476031&pd_rd_w=qGmeM&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Wallpapers",
+                "link": "/s?_encoding=UTF8&i=home-improvement&rh=n%3A87322479031%2Cp_36%3A-29900%2Cp_72%3A1318476031&dc=&fs=true&qid=1714750891&rnid=1318475031&ref=sr_nr_p_72_1&ds=v1%3AKT2aFWvve4xsaDjrU17ctKHJFfdbS%2FW1Ex2L5A6belw&pd_rd_w=qGmeM&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "Explore all",
+                "link": "/b?_encoding=UTF8&node=4286640031&pd_rd_w=qGmeM&content-id=amzn1.sym.2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_p=2eab8373-f2e6-4b01-97aa-c5592db6ec60&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=DWRik&pd_rd_r=8e3ca1f2-be1c-4685-8851-4b1523809eb1&ref_=pd_hp_d_atf_unk"
+            },
+            {
+                "text": "See all offers",
+                "link": "/b?_encoding=UTF8&node=28253258031&ref=ls_gwc_mb_en8_&pd_rd_w=gSvLS&content-id=amzn1.sym.c3d6dcd7-a456-4e76-a621-9ab297c0d67c&pf_rd_p=c3d6dcd7-a456-4e76-a621-9ab297c0d67c&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_ls_gwc_pc_en4_"
+            },
+            {
+                "text": "See all",
+                "link": "/s?_encoding=UTF8&bbn=5925789031&rh=n%3A5925789031%2Cp_n_format_browse-bin%3A19560801031&pd_rd_w=FrCmK&content-id=amzn1.sym.5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_p=5c71aec9-f305-470c-a5ee-954c638d1aa3&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_PB"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "JustLatest Scalp Massage, Solar Powered Scalp Massager (Marble Pink), Head Massager, Hair Massager For Hair Growth",
+                "link": "/JustLatest-Massager-Marble-Scrubber-Shampoo/dp/B0D3Z2BSPB?_encoding=UTF8&pd_rd_w=En5rh&content-id=amzn1.sym.35827ebe-9162-4dde-a4ca-9b8eabc86f05&pf_rd_p=35827ebe-9162-4dde-a4ca-9b8eabc86f05&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_NSS"
+            },
+            {
+                "text": "See all offers",
+                "link": "/b?_encoding=UTF8&node=21469514031&pd_rd_w=YhKZx&content-id=amzn1.sym.f4f209c2-adc0-46c0-aaca-81ff10378452&pf_rd_p=f4f209c2-adc0-46c0-aaca-81ff10378452&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_unk"
+            },
+            {
+                "text": "Explore more",
+                "link": "/s?_encoding=UTF8&node=50916365031&pd_rd_w=j8oiw&content-id=amzn1.sym.de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_p=de84ee3f-a07f-47cd-ac44-50f5d6cbb587&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_a2i_gw_cml"
+            },
+            {
+                "text": "See all",
+                "link": "/l/10894223031?_encoding=UTF8&pd_rd_w=xPpgy&content-id=amzn1.sym.105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_p=105c01b2-ed5b-4ed1-8e9a-201bdd7dd684&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_LPDEALS"
+            },
+            {
+                "text": "See all offers",
+                "link": "/b?_encoding=UTF8&node=28253258031&ref=ls_gwc_mb_en8_&pd_rd_w=ycDRw&content-id=amzn1.sym.e95b9130-39bd-4eac-a32f-c37e551d1c3c&pf_rd_p=e95b9130-39bd-4eac-a32f-c37e551d1c3c&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_ls_gwc_pc_en2_"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "Kingsman Furnitures ABEL Rattan Teak Wood Accent Arm Chair for Home Bedroom, Living, Dining, Drawing Room | Ultra Soft...",
+                "link": "/Kingsman-Furnitures-Arm-Bedroom-Comfortable/dp/B0CJRSWH81?_encoding=UTF8&pd_rd_w=9f56a&content-id=amzn1.sym.857be98a-7ecc-4eec-adc9-d795efa5f062&pf_rd_p=857be98a-7ecc-4eec-adc9-d795efa5f062&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_ls_gwc_pc_en2_"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "ireka HOMES Blue Nebula Acacia Wood Coaster Set (Set of 4) – Premium Handcrafted Wooden Drink Coasters with Stunning...",
+                "link": "/Ireka-Homes-Nebula-Acacia-Coaster/dp/B0DYK79L9X?_encoding=UTF8&pd_rd_w=0ZJVo&content-id=amzn1.sym.460652cf-4360-497b-bf2c-6d705a9510a7&pf_rd_p=460652cf-4360-497b-bf2c-6d705a9510a7&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_kar_gw_pc_en_"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "SleepSmith Mattress Topper with Flip Memory Foam & Graphite Infused Cloud Foam, 2-in-1 Reversible Soft & Body Supportive...",
+                "link": "/SleepSmith-Graphite-Reversible-Supportive-Mattress/dp/B09SDGFPKV?_encoding=UTF8&pd_rd_w=YDO9s&content-id=amzn1.sym.f381d7cd-37a7-4cc6-8d0c-df6d8b7efbb7&pf_rd_p=f381d7cd-37a7-4cc6-8d0c-df6d8b7efbb7&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_LPDEALS"
+            },
+            {
+                "text": "See all offers",
+                "link": "/b?_encoding=UTF8&node=14311774031&pd_rd_w=Jtl8b&content-id=amzn1.sym.966443ae-01a3-4f6e-8ec8-db2cdd3e9cd0&pf_rd_p=966443ae-01a3-4f6e-8ec8-db2cdd3e9cd0&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_sah_gw_pc_en_"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "IRA Papasan Comfortable Recliner Chair with Cushion | Folding Wooden Chair Supports 120kg | Velvet Fabric | for Living...",
+                "link": "/IRA-Comfortable-Recliner-Supports-Entrance/dp/B0F7QZMVJM?_encoding=UTF8&pd_rd_w=k1921&content-id=amzn1.sym.0903e2bf-52b9-497b-9260-ef0ef8c44d4a&pf_rd_p=0903e2bf-52b9-497b-9260-ef0ef8c44d4a&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_NAMPromotionCoupons"
+            },
+            {
+                "text": "Previous page",
+                "link": "#"
+            },
+            {
+                "text": "Next page",
+                "link": "#"
+            },
+            {
+                "text": "ENRICH HOMES Super Soft Microfiber 2800 GSM Floor Mat for Bedroom – Water Absorbent, Anti-Skid Bath Mat, Doormat for...",
+                "link": "/ENRICH-HOMES-Super-Microfiber-Bedroom/dp/B0F5MT3XGV?_encoding=UTF8&pd_rd_w=uijx5&content-id=amzn1.sym.f873c373-15a4-42e4-a288-fa1b025edc64&pf_rd_p=f873c373-15a4-42e4-a288-fa1b025edc64&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_NAMBOTTLES"
+            },
+            {
+                "text": "See all",
+                "link": "/b?_encoding=UTF8&node=215583808031&pd_rd_w=3XyGw&content-id=amzn1.sym.058d8fe0-146f-4058-bf9b-6ea414e09021&pf_rd_p=058d8fe0-146f-4058-bf9b-6ea414e09021&pf_rd_r=CD090MH8JMQ5AA9CRKA2&pd_rd_wg=xMlZt&pd_rd_r=c14b61c4-fcd8-43a6-b3a8-dffc0ac5bcb1&ref_=pd_hp_d_btf_LPDEALS"
+            },
+            {
+                "text": "View or edit your browsing history",
+                "link": "/gp/history"
+            },
+            {
+                "text": "View or edit your browsing history",
+                "link": "/gp/history"
+            },
+            {
+                "text": "Back to top",
+                "link": null
+            },
+            {
+                "text": "About Amazon",
+                "link": "https://www.aboutamazon.in/?utm_source=gateway&utm_medium=footer"
+            },
+            {
+                "text": "Careers",
+                "link": "https://amazon.jobs"
+            },
+            {
+                "text": "Press Releases",
+                "link": "https://press.aboutamazon.in/?utm_source=gateway&utm_medium=footer"
+            },
+            {
+                "text": "Amazon Science",
+                "link": "https://www.amazon.science"
+            },
+            {
+                "text": "Facebook",
+                "link": "https://www.facebook.com/AmazonIN"
+            },
+            {
+                "text": "Twitter",
+                "link": "https://x.com/AmazonIN"
+            },
+            {
+                "text": "Instagram",
+                "link": "https://www.instagram.com/amazondotin"
+            },
+            {
+                "text": "Sell on Amazon",
+                "link": "/b/?node=2838698031&ld=AZINSOANavDesktopFooter_C&ref_=nav_footer_sell_C"
+            },
+            {
+                "text": "Sell under Amazon Accelerator",
+                "link": "https://accelerator.amazon.in/?ref_=map_1_b2b_GW_FT"
+            },
+            {
+                "text": "Protect and Build Your Brand",
+                "link": "https://brandservices.amazon.in/?ref=AOINABRLGNRFOOT&ld=AOINABRLGNRFOOT"
+            },
+            {
+                "text": "Amazon Global Selling",
+                "link": "https://sell.amazon.in/grow-your-business/amazon-global-selling.html?ld=AZIN_Footer_V1&ref=AZIN_Footer_V1"
+            },
+            {
+                "text": "Supply to Amazon",
+                "link": "https://supply.amazon.com/?ref_=footer_sta&lang=en-IN"
+            },
+            {
+                "text": "Become an Affiliate",
+                "link": "https://affiliate-program.amazon.in/?utm_campaign=assocshowcase&utm_medium=footer&utm_source=GW&ref_=footer_assoc"
+            },
+            {
+                "text": "Fulfilment by Amazon",
+                "link": "https://services.amazon.in/services/fulfilment-by-amazon/benefits.html/ref=az_footer_fba?ld=AWRGINFBAfooter"
+            },
+            {
+                "text": "Advertise Your Products",
+                "link": "https://advertising.amazon.in/?ref=Amz.in"
+            },
+            {
+                "text": "Amazon Pay on Merchants",
+                "link": "https://www.amazonpay.in/merchant"
+            },
+            {
+                "text": "Your Account",
+                "link": "/gp/css/homepage.html?ref_=footer_ya"
+            },
+            {
+                "text": "Returns Centre",
+                "link": "/gp/css/returns/homepage.html?ref_=footer_hy_f_4"
+            },
+            {
+                "text": "Recalls and Product Safety Alerts",
+                "link": "https://www.amazon.in/your-product-safety-alerts?ref_=footer_bsx_ypsa"
+            },
+            {
+                "text": "100% Purchase Protection",
+                "link": "/gp/help/customer/display.html?nodeId=201083470&ref_=footer_swc"
+            },
+            {
+                "text": "Amazon App Download",
+                "link": "/gp/browse.html?node=6967393031&ref_=footer_mobapp"
+            },
+            {
+                "text": "Help",
+                "link": "/gp/help/customer/display.html?nodeId=200507590&ref_=footer_gw_m_b_he"
+            },
+            {
+                "text": "English",
+                "link": "/customer-preferences/edit?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_lang"
+            },
+            {
+                "text": "India",
+                "link": "/customer-preferences/country?ie=UTF8&preferencesReturnUrl=%2F&ref_=footer_icp_cp"
+            },
+            {
+                "text": "AbeBooksBooks, art& collectibles",
+                "link": "https://www.abebooks.com/"
+            },
+            {
+                "text": "Amazon Web ServicesScalable CloudComputing Services",
+                "link": "https://aws.amazon.com/what-is-cloud-computing/?sc_channel=EL&sc_campaign=IN_amazonfooter"
+            },
+            {
+                "text": "AudibleDownloadAudio Books",
+                "link": "https://www.audible.in/"
+            },
+            {
+                "text": "IMDbMovies, TV& Celebrities",
+                "link": "https://www.imdb.com/"
+            },
+            {
+                "text": "ShopbopDesignerFashion Brands",
+                "link": "https://www.shopbop.com/"
+            },
+            {
+                "text": "Amazon BusinessEverything ForYour Business",
+                "link": "/business?ref=footer_aingw"
+            },
+            {
+                "text": "Amazon Prime Music100 million songs, ad-freeOver 15 million podcast episodes",
+                "link": "/music/prime?ref=footer_apm"
+            },
+            {
+                "text": "Conditions of Use & Sale",
+                "link": "/gp/help/customer/display.html?nodeId=200545940&ref_=footer_cou"
+            },
+            {
+                "text": "Privacy Notice",
+                "link": "/gp/help/customer/display.html?nodeId=200534380&ref_=footer_privacy"
+            },
+            {
+                "text": "Interest-Based Ads",
+                "link": "/gp/help/customer/display.html?nodeId=202075050&ref_=footer_iba"
+            }
+        ],
+        "status": "ok"
+    },
+    {
+        "url": "https://httpstat.us/503",
+        "status": "skipped (robots.txt)"
+    },
+    {
+        "url": "https://httpstat.us/404",
+        "status": "skipped (robots.txt)"
+    },
+    {
+        "url": "https://example.com/",
+        "status": "failed (max retries)"
+    }
+]
